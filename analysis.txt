@@ -1,0 +1,41 @@
+1) Data consists of 705 rows and 13 columns
+
+2)Integer (int64): 5
+
+.)Student_ID
+.Age
+.Mental_Health_Score
+.Conflicts_Over_Social_Media
+.Addicted_Score
+
+.)Float (float64): 2
+
+.Avg_Daily_Usage_Hours
+.Sleep_Hours_Per_Night
+
+.)String (str): 6
+
+.Gender
+.Academic_Level
+.Country
+.Most_Used_Platform
+.Affects_Academic_Performance
+.Relationship_Status
+
+
+3)No missing values
+4)No duplicated columns
+5)Student_ID has lesser correlation with others so we drop that
+6)After that we again check duplicates and remove 1 row
+7) 353 Females 351 Males
+8) 50 percent undergraduate 46 percent graduate 3 percent high school
+9) Instagram is highest used platform 248 users 
+10)Youtube has low user rate only 10
+11) Most addicted students are around 50 to 60 (9)
+12) Most students has addicted score around (7)
+13) Hardly there is 2 to 3 students whose addicted score is (2)
+14) 64 percent students Affects_Academic_Performance while 35 percent did not affect the study
+15)Most students average daily usage is between 4 to 6 hours
+16) Most students Sleep_Hours_Per_Night is between 6 to 8 hours
+17) The graph between Sleep_Hours_Per_Night and Avg_Daily_Usage_Hours is linear negative because Sleep hours decreasing as Avg_Daily_Usage_Hours is increasing
+18) Sbsai zyada addiction score Instagram pr Females ka hai 
